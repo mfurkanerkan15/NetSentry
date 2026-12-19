@@ -1,0 +1,23 @@
+# NetSentry configuration example.
+# Secrets (tokens, webhooks) are NEVER stored here; set them via environment variables:
+#   NETSENTRY_TELEGRAM_TOKEN
+#   NETSENTRY_TELEGRAM_CHAT_ID
+#   NETSENTRY_DISCORD_WEBHOOK
+
+db_path: netsentry.db
+
+scan:
+  target: 192.168.1.0/24
+  interval_seconds: 60
+  offline_after_missed_scans: 3
+  risky_ports: [21, 23, 445, 3389]
+
+alerts:
+  cooldown_minutes: 30
+  telegram:
+    enabled: false
+  discord:
+    enabled: false
+
+privacy:
+  mask_macs_in_logs: true
