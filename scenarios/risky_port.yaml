@@ -1,0 +1,22 @@
+name: risky_port
+description: Workstation exposes Telnet (23) and RDP (3389) on tick 2.
+gateway_ip: 192.168.1.1
+ticks:
+  - offset_seconds: 0
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+      - ip: 192.168.1.20
+        mac: "04:d9:f5:00:00:20"
+        hostname: workstation.local
+        ports: [80, 443]
+  - offset_seconds: 60
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+      - ip: 192.168.1.20
+        mac: "04:d9:f5:00:00:20"
+        hostname: workstation.local
+        ports: [23, 80, 443, 3389]

@@ -1,0 +1,17 @@
+name: randomized_mac
+description: A mobile phone joins using a locally administered randomized MAC.
+gateway_ip: 192.168.1.1
+ticks:
+  - offset_seconds: 0
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+  - offset_seconds: 60
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+      - ip: 192.168.1.42
+        mac: "da:a1:19:00:00:42"
+        hostname: phone.local

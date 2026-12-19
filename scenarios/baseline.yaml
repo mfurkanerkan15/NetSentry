@@ -1,0 +1,30 @@
+name: baseline
+description: Steady-state home network with gateway, NAS, and workstation.
+gateway_ip: 192.168.1.1
+ticks:
+  - offset_seconds: 0
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+        ports: [80, 443]
+      - ip: 192.168.1.10
+        mac: "b8:27:eb:00:00:10"
+        hostname: nas.local
+        ports: [22, 443]
+      - ip: 192.168.1.20
+        mac: "04:d9:f5:00:00:20"
+        hostname: workstation.local
+  - offset_seconds: 60
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+        ports: [80, 443]
+      - ip: 192.168.1.10
+        mac: "b8:27:eb:00:00:10"
+        hostname: nas.local
+        ports: [22, 443]
+      - ip: 192.168.1.20
+        mac: "04:d9:f5:00:00:20"
+        hostname: workstation.local

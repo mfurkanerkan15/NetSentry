@@ -1,0 +1,27 @@
+name: device_offline
+description: NAS misses 3 consecutive scans and transitions to offline.
+gateway_ip: 192.168.1.1
+ticks:
+  - offset_seconds: 0
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+      - ip: 192.168.1.10
+        mac: "b8:27:eb:00:00:10"
+        hostname: nas.local
+  - offset_seconds: 60
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+  - offset_seconds: 120
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
+  - offset_seconds: 180
+    devices:
+      - ip: 192.168.1.1
+        mac: "50:c7:bf:00:00:01"
+        hostname: router.local
